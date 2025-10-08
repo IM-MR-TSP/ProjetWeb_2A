@@ -1,0 +1,33 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Welcome to ur biblio{% endblock %}
+
+{% block body %}
+<h1>bilblio index</h1>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>Id</th>
+            <th>Biblio</th>
+            <th>Description</th>
+            <th> &nbsp;</th>
+        </tr>
+    </thead>
+    <tbody>
+		{% for biblio in biblioteques %}
+        <tr>
+            <td>{{ biblio.id }} </td>
+            <td>{{ biblio.nom }}</td>
+            <td>{{ biblio.description }}</td>
+            
+        	<td><a href="{{ path('biblioteque_show', {'id': biblio.id}) }}">show</a></td>
+        </tr>
+
+          {% endfor %} {# todos #}
+          {#% dump todos %#}
+			
+
+    </tbody>
+</table>
+{% endblock %}

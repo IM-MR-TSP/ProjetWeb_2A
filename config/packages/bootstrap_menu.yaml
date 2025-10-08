@@ -1,0 +1,8 @@
+bootstrap_menu:
+  menus:
+    main:
+      items:
+        Biblios:
+          label: 'Biblioteque'
+          route: 'biblioteque_index'
+ 

@@ -1,0 +1,2 @@
+inventaire : biblioteque : nom , description
+objet : video game : nom , description, categorie , date de sortie, platform

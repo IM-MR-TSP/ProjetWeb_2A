@@ -1,0 +1,37 @@
+{% extends 'base.html.twig' %}
+{% block title %}biblioteque n°{{ biblioteque.id }}{% endblock %}
+
+{% block body %}
+    <h1>Biblioteque</h1>
+
+       {% dump biblioteque %}
+
+    <table class="table">
+        <tbody>
+            <tr>
+                <th>Id</th>
+                <td>{{ biblioteque.id }}</td>
+            </tr>
+            <tr>
+                <th>Nom</th>
+                <td>{{ biblioteque.nom }}</td>
+  
+             <tr>
+                  <th>Jeu Video</th>
+                  <td>
+                  <ul>
+                  {%  for jeu in biblioteque.jeuxVideo %}
+                  <li>
+                  <a href="{{ path('jeu_show', {'id': jeu.id}) }}">{{ jeu.nom}}</a>
+                  </li>
+                  {% endfor %} {# [inventaire].[objets] #}
+                  </ul> 
+                  </td>
+              </tr>
+          </tbody>
+      </table>
+
+    <a href="{{ path('biblioteque_index') }}">back to list</a>
+
+{% endblock %} {# body #} 
+{# ... #} 

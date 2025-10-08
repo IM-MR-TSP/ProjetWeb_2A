@@ -1,0 +1,40 @@
+{% extends 'base.html.twig' %}
+{% block title %}jeu n°{{ jeu.id }}{% endblock %}
+
+{% block body %}
+    <h1>JeuVideo</h1>
+
+       {% dump jeu %}
+
+    <table class="table">
+        <tbody>
+            <tr>
+                <th>Id</th>
+                <td>{{ jeu.id }}</td>
+            </tr>
+            <tr>
+                <th>Nom</th>
+                <td>{{ jeu.nom }}</td>
+            </tr>
+            <tr>
+                <th>Description</th>
+                <td>{{ jeu.description }}</td>
+            </tr>
+            <tr>
+                <th>Categorie</th>
+                <td>{{ jeu.categorie }}</td>
+            </tr>
+            <tr>
+                <th>Platforme</th>
+                <td>{{ jeu.platforme }}</td>
+            </tr>
+            <tr>
+                <th>Anne de sortie</th>
+                <td>{{ jeu.AnneeSortie }}</td>
+            </tr>
+        </tbody>
+    </table>
+<a href="{{ path('biblioteque_show', {'id': jeu.biblioteque.id}) }}">back to biblioteque</a>
+
+{% endblock %} {# body #} 
+{# ... #} 
